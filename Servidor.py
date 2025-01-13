@@ -232,6 +232,8 @@ def read_emails_from_file():
 
 async def start_smtp_server():
     from Servidor import start_server  # Asegúrate de importar correctamente tu función `start_server`
+import utils.transport
+import utils.session
     await start_server()
 if __name__ == "__main__":
     asyncio.run(start_smtp_server())
